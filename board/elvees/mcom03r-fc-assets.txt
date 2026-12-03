@@ -1,4 +1,5 @@
 audio/audiosample.wav
+audio/chromaprint-ref.wav
 facesdk/test-videos/pedestrian_area.h264
 isp/img_4k_rggb.flx
 isp/img_fhd_rggb.flx
